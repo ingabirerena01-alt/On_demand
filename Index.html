@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <div class="bg-[#0CA389] h-13 w-full">
+    <div class="bg-[#0CA389] h-13 w-full  sm:px-6">
         <div class="flex gap-10 max-w-6xl mx-auto">
             <div class=" hidden lg:block  lg:flex items-left">
                 <img class=" h-6 w-6 invert" src="1fed8ff1-73ba-40ac-b5ac-73b0a2956796.svg" alt="location">
@@ -21,30 +21,83 @@
                     class="hidden md:block lg:block lg:flex items-center text-white text-sm font-semibold whitespace-nowrap ">
                     Welcome to Fastkart! "Wrap new offers/gift every single day on Weekends"</h4>
             </div>
-            <div class="flex items-right ml-auto">
+            <div class="flex items-right ml-auto sm:shrink-0">
                 <img class="h-6 w-6" src="united-states.png" alt="United States">
                 <div class="text-white text-sm font-semibold whitespace-nowrap ml-2">English</div>
                 <img class=" h-6 w-6 invert" src="download.svg" alt="location">
                 <div class="h-5 w-[1px] ml-4 bg-white/60"></div>
                 <a href="#" class="text-white text-sm font-semibold whitespace-nowrap ml-4">USD</a>
-                <img class=" h-6 w-6 invert" src="download.svg" alt="location">
+                <img class=" h-6 w-6 invert" src="download.svg" alt="dropdown">
             </div>
         </div>
     </div>
-    <div class="h-30 w-full flex max-w-6xl mx-auto mt-6 gap-10">
-        <div>
-             <img class="h-6 w-auto shrink-0" src="1 (1).png" alt="Logo">
+    <div class=" flex-col items-center gap-4 p-4 md:flex-row md:items-center md:justify-start h-10 w-full flex max-w-6xl mx-auto mt-6 gap-10">
+        <div class="flex gap-30 lg:gap-2">
+            <div>
+            <img class="md:hidden lg:hidden h-6 w-auto shrink-0" src="more options.svg" alt="menu">
         </div>
-        <div class="h-10 w-auto border border-gray-300 flex items-center gap-2 p-3 lg:shrink-0">
-            <img class=" h-6 w-6 bg-blue-200 invert" src="1fed8ff1-73ba-40ac-b5ac-73b0a2956796.svg" alt="location">
-            <div class="text-[#0CA389] font-bold text-lg whitespace-nowrap md:hidden lg:block">Your Location</div>
-            <img class=" h-3 w-3 md:hidden lg:block" src="download.svg" alt="location">
+            <img class="h-6 w-auto shrink-0" src="1 (1).png" alt="Logo">
+            <div>
+            <img class="md:hidden lg:hidden h-6 w-auto shrink-0" src="profile.svg" alt="profile">
         </div>
-        <div class="relative flex border border-gray-300 h-10">
+        </div>
+        <div
+            class="h-10 w-auto border border-gray-300 flex items-center gap-2 p-3 hidden md:flex lg:flex lg:shrink-0">
+            <img class=" h-6 w-6 bg-slate-200 " src="1fed8ff1-73ba-40ac-b5ac-73b0a2956796.svg" alt="location">
+            <div class="text-[#0CA389] font-bold text-lg whitespace-nowrap md:hidden lg:flex ">Your Location </div>
+            <img class=" h-3 w-3 hidden lg:block" src="download.svg" alt="arrow-down">
+        </div>
+        <div class="hidden lg:flex relative flex border border-gray-300 h-10">
             <input type="text" placeholder="I'm searching for ... "
-            class="text-black text-left bg-white/100 px-30 py-2 ">
-          <button
-            class=" bg-orange-400 px-2 py-2.5 "><img class=" h-6 w-6 invert" src="Search.svg" alt="search"></button>
+                class="text-black text-left bg-white/100 px-30 py-2 ">
+            <button class="bg-orange-400 h-10 w-16 "><img class="h-8 w-10 invert" src="Search.svg"
+                    alt="search"></button>
+        </div>
+         <div class="hidden lg:flex gap-2 ">
+            <img class=" h-6 w-auto" src="phone.svg" alt="call">
+            <img class=" h-6 w-auto" src="favorite.svg" alt="like">
+            <img class=" h-6 w-auto" src="shoping bag.svg" alt="bag-icon">
+            <img class=" h-6 w-auto" src="profile.svg" alt="profile">
+        </div>
+    </div>
+    <div class="flex-row items-center gap-30 p-4 md:flex-row md:items-center md:justify-start h-10 w-full flex max-w-6xl mx-auto mt-6 gap-10">
+        <div class="h-9 w-40 gap-2 bg-[#0CA389] flex">
+            <img class="h-6 w-auto invert mt-1 ml-2" src="more options.svg" alt="menu">
+            <h3 class="mt-1 text-white font-semibold ">All categories</h3>
+        </div>
+        <div class="flex gap-5">
+            <div class="flex gap-1">
+               <h5>Home</h5> 
+                <img class=" mt-2 h-3 w-4" src="download.svg" alt="location">
+            </div>
+            <div class="flex gap-1">
+               <h5>Shop</h5> 
+                <img class=" mt-2 h-3 w-4" src="download.svg" alt="location">
+            </div>
+            <div class="flex gap-1">
+               <h5>Product</h5> 
+                <img class=" mt-2 h-3 w-4" src="download.svg" alt="location">
+            </div>
+            <div class="flex gap-1 whitespace-nowrap">
+               <h5>Mega Menu</h5> 
+                <img class=" mt-2 h-3 w-4" src="download.svg" alt="location">
+            </div>
+            <div class="flex gap-1">
+               <h5>Blog</h5> 
+                <img class=" mt-2 h-3 w-4" src="download.svg" alt="location">
+            </div>
+            <div class="flex gap-1">
+               <h5>Pages</h5> 
+                <img class=" mt-2 h-3 w-4" src="download.svg" alt="location">
+            </div>
+            <div class="flex gap-1">
+               <h5>Seller</h5> 
+                <img class=" mt-2 h-3 w-4" src="download.svg" alt="location">
+            </div>
+        </div>
+        <div class="h-9 w-40 gap-2 bg-[#9ddacf] flex">
+            <img class="h-6 w-auto #9ddacf mt-1 ml-2" src="lightning.svg" alt="light">
+            <h3 class="mt-1 text-white font-semibold ">Deal Today</h3>
         </div>
     </div>
 </body>
